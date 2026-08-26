@@ -8,4 +8,4 @@ RUN pip install --no-cache-dir -r /app/mkb_AAGGG/mitron/POLIVISION/requirements.
 
 EXPOSE 7860
 
-CMD ["streamlit", "run", "/app/mkb_AAGGG/mitron/POLIVISION/app.py", "--server.address=0.0.0.0", "--server.port=7860", "--server.headless=true"]
+CMD ["sh", "-c", "PORT=${PORT:-7860}; case \"$PORT\" in ''|*[!0-9]*) PORT=7860 ;; esac; streamlit run /app/mkb_AAGGG/mitron/POLIVISION/app.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true"]
