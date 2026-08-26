@@ -1,0 +1,841 @@
+Date,Company,Particular,Premium_Forecast,Policies_Forecast,Premium_Raw_Forecast,Policies_Raw_Forecast,Premium_Model,Policies_Model,Forecast_Version,Lookup_Date,Forecast_Status
+2026-08-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,8.11,0.0,8.11,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,17.37,4.0,17.37,4.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,19.24,1.0,19.24,1.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,16.52,4.0,16.52,4.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,18.89,1.0,18.89,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Single Premium,23.16,0.0,23.16,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ACKO LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.4,173.0,0.4,173.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.27,143.0,0.27,143.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.36,171.0,0.36,171.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.38,161.0,0.38,161.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.28,155.0,0.28,155.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.35,203.0,0.35,203.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ACKO LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,7.81,0.0,7.81,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,1.29,0.0,1.29,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,207.35,11.0,207.35,11.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,931.03,25.0,931.03,25.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,799.43,12.0,799.43,12.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,633.16,5.0,633.16,5.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,661.45,10.0,661.45,10.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Single Premium,517.57,3.0,517.57,3.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,10.39,19.0,10.39,19.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,22.72,28.0,22.72,28.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,8.14,4.0,8.14,4.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,12.09,11.0,12.09,11.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,11.18,16.0,11.18,16.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,13.28,6.0,13.28,6.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,306.11,25780.0,306.11,25780.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,428.52,33120.0,428.52,33120.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,276.92,24094.0,276.92,24094.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,376.1,30311.0,376.1,30311.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,525.83,36955.0,525.83,36955.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,407.25,31566.0,407.25,31566.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,20.17,284.0,20.17,284.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,38.11,379.0,38.11,379.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,38.2,346.0,38.2,346.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,49.49,492.0,49.49,492.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,78.95,527.0,78.95,527.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ADITYA BIRLA SUN LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,65.62,541.0,65.62,541.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,1.0,0.0,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.02,0.0,0.02,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,35.79,5.0,35.79,5.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,37.14,2.0,37.14,2.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,33.25,0.0,33.25,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,33.94,1.0,33.94,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,45.9,3.0,45.9,3.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,35.7,2.0,35.7,2.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.01,0.0,0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.01,0.0,0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,2.99,1.0,2.99,1.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,2.87,3.0,2.87,3.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,37.11,2.0,37.11,2.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1.58,2.0,1.58,2.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,78.52,5233.0,78.52,5233.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,84.27,6082.0,84.27,6082.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,63.24,4932.0,63.24,4932.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,76.68,5387.0,76.68,5387.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,93.83,6001.0,93.83,6001.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,75.65,5454.0,75.65,5454.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,6.16,144.0,6.16,144.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,6.4,144.0,6.4,144.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,10.19,187.0,10.19,187.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,9.68,202.0,9.68,202.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,8.68,142.0,8.68,142.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AGEAS FEDERAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,7.9,139.0,7.9,139.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.09,0.0,0.09,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.48,0.0,1.48,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,2.4,0.0,2.4,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.51,0.0,1.51,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,2.27,0.0,2.27,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,2.56,0.0,2.56,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,2.5,0.0,2.5,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,16.59,23.0,16.59,23.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,9.03,10.0,9.03,10.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,15.08,16.0,15.08,16.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,8.14,14.0,8.14,14.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,9.72,43.0,9.72,43.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,6.67,17.0,6.67,17.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,11.23,1546.0,11.23,1546.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,11.98,1589.0,11.98,1589.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,8.93,1253.0,8.93,1253.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,9.83,1460.0,9.83,1460.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,16.47,2042.0,16.47,2042.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,15.71,1961.0,15.71,1961.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1.66,34.0,1.66,34.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.68,27.0,4.68,27.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1.3,23.0,1.3,23.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1.75,31.0,1.75,31.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2.81,43.0,2.81,43.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AVIVA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1.11,27.0,1.11,27.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AXIS MAX LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,204.93,30.0,204.93,30.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,161.96,8.0,161.96,8.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,163.94,3.0,163.94,3.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,164.27,11.0,164.27,11.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,180.26,11.0,180.26,11.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AXIS MAX LIFE INSURANCE LIMITED,Group Single Premium,151.5,2.0,151.5,2.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,5.57,28.0,5.57,28.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,8.51,33.0,8.51,33.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,15.59,30.0,15.59,30.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,27.11,27.0,27.11,27.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,9.67,14.0,9.67,14.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AXIS MAX LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,1.97,10.0,1.97,10.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,723.5,78454.0,723.5,78454.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,864.66,72872.0,864.66,72872.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,619.69,74727.0,619.69,74727.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,731.53,78728.0,731.53,78728.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,1087.98,89788.0,1087.98,89788.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Non Single Premium,864.53,98508.0,864.53,98508.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,209.72,1303.0,209.72,1303.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,232.76,1361.0,232.76,1361.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,167.44,1093.0,167.44,1093.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,199.78,1194.0,199.78,1194.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,289.81,1509.0,289.81,1509.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,AXIS MAX LIFE INSURANCE LIMITED,Individual Single Premium,217.46,1375.0,217.46,1375.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BAJAJ LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,782.44,20.0,782.44,20.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,596.68,20.0,596.68,20.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,521.48,21.0,521.48,21.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,413.02,16.0,413.02,16.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,378.6,16.0,378.6,16.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BAJAJ LIFE INSURANCE LIMITED,Group Single Premium,401.68,6.0,401.68,6.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,83.79,25.0,83.79,25.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,18.06,20.0,18.06,20.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,28.73,11.0,28.73,11.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,24.15,26.0,24.15,26.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,39.16,27.0,39.16,27.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BAJAJ LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,50.39,29.0,50.39,29.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,553.75,51576.0,553.75,51576.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,694.11,67380.0,694.11,67380.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,516.06,49907.0,516.06,49907.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,562.05,54148.0,562.05,54148.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,753.41,84457.0,753.41,84457.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BAJAJ LIFE INSURANCE LIMITED,Individual Non Single Premium,632.83,67807.0,632.83,67807.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,64.9,616.0,64.9,616.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,65.73,648.0,65.73,648.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,69.13,500.0,69.13,500.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,87.34,638.0,87.34,638.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,109.76,887.0,109.76,887.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BAJAJ LIFE INSURANCE LIMITED,Individual Single Premium,106.06,688.0,106.06,688.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,4.76,0.0,4.76,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,5.48,0.0,5.48,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,3.59,1.0,3.59,1.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,5.07,1.0,5.07,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,6.84,4.0,6.84,4.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Single Premium,4.16,2.0,4.16,2.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,0.35,0.0,0.35,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,1.05,0.0,1.05,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,0.39,0.0,0.39,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,0.44,1.0,0.44,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,0.09,0.0,0.09,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Group Yearly Renewable Premium,1.98,0.0,1.98,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,24.97,3271.0,24.97,3271.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,35.89,4103.0,35.89,4103.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,22.72,3043.0,22.72,3043.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,29.55,3814.0,29.55,3814.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,42.41,4797.0,42.41,4797.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Non Single Premium,36.84,4831.0,36.84,4831.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.07,17.0,0.07,17.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.03,16.0,0.03,16.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.06,19.0,0.06,19.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.05,12.0,0.05,12.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.09,15.0,0.09,15.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BANDHAN LIFE INSURANCE LIMITED (FORMERLY AEGON LIFE INSURANCE COMPANY LIMITED),Individual Single Premium,0.68,24.0,0.68,24.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,3.09,0.0,3.09,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5.61,0.0,5.61,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,3.79,0.0,3.79,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,4.95,0.0,4.95,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,10.56,1.0,10.56,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5.18,0.0,5.18,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,3.41,2.0,3.41,2.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,22.69,2.0,22.69,2.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,13.02,20.0,13.02,20.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.55,7.0,0.55,7.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.12,3.0,0.12,3.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,7.12,4.0,7.12,4.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,47.42,4263.0,47.42,4263.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,75.99,5399.0,75.99,5399.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,46.71,3789.0,46.71,3789.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,66.44,4789.0,66.44,4789.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,119.2,6402.0,119.2,6402.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,66.05,5779.0,66.05,5779.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,8.63,99.0,8.63,99.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,11.53,92.0,11.53,92.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,6.4,3052.0,6.4,3052.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,3.88,0.0,3.88,-2962.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Adjusted Negative Forecast
+2026-12-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.36,42.0,4.36,42.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,BHARTI AXA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.49,2785.0,4.49,2785.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.07,0.0,0.07,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.08,0.0,0.08,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.08,0.0,0.08,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,45.44,0.0,45.44,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,137.64,0.0,137.64,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,124.4,1.0,124.4,1.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,49.16,0.0,49.16,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,62.36,1.0,62.36,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,51.3,1.0,51.3,1.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,28.74,0.0,28.74,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,12.09,0.0,12.09,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,10.36,0.0,10.36,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,8.5,1.0,8.5,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,7.56,0.0,7.56,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,4.89,0.0,4.89,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,184.47,13905.0,184.47,13905.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,223.07,16991.0,223.07,16991.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,174.72,21336.0,174.72,21336.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,615.84,34368.0,615.84,34368.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,146.37,12296.0,146.37,12296.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,172.32,14244.0,172.32,14244.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,5.38,44.0,5.38,44.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,5.0,52.0,5.0,52.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.47,34.0,4.47,34.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,8.06,47.0,8.06,47.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,9.4,62.0,9.4,62.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CANARA HSBC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,16.26,75.0,16.26,75.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.15,0.0,0.15,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.16,0.0,0.16,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.18,0.0,0.18,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.16,0.0,0.16,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.19,0.0,0.19,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.18,0.0,0.18,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,22.51,25.0,22.51,25.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,29.33,10.0,29.33,10.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,23.46,16.0,23.46,16.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,28.51,18.0,28.51,18.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,33.87,8.0,33.87,8.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,43.11,14.0,43.11,14.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,8.47,1.0,8.47,1.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,3.31,0.0,3.31,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.13,6.0,0.13,6.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.32,1.0,0.32,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.76,20.0,0.76,20.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,CREDITACCESS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.13,0.0,0.13,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,4.81,0.0,4.81,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.42,0.0,0.42,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.04,0.0,0.04,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.06,0.0,0.06,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.14,0.0,0.14,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,2.0,-0.01,2.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Adjusted Negative Forecast
+2026-09-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,-2.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Adjusted Negative Forecast
+2026-10-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,-0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Adjusted Negative Forecast
+2026-11-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.12,1.0,0.12,1.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,44.72,3627.0,44.72,3627.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,44.17,3906.0,44.17,3906.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,33.94,2943.0,33.94,2943.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,44.7,3478.0,44.7,3478.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,79.82,4911.0,79.82,4911.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,50.44,3625.0,50.44,3625.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.31,1008.0,0.31,1008.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.66,2517.0,0.66,2517.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.14,1505.0,0.14,1505.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.92,2458.0,0.92,2458.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1.08,4025.0,1.08,4025.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,EDELWEISS LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,0.88,18.0,0.88,18.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,EXIDE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.29,0.0,1.29,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.25,0.0,1.25,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.28,3.0,1.28,3.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.76,0.0,1.76,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1.87,0.0,1.87,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,2.08,0.0,2.08,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,4.52,5.0,4.52,5.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,12.84,20.0,12.84,20.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,15.7,9.0,15.7,9.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,80.93,3.0,80.93,3.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,21.51,15.0,21.51,15.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,9.05,12.0,9.05,12.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,68.91,8470.0,68.91,8470.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,68.76,7985.0,68.76,7985.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,54.36,6595.0,54.36,6595.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,56.81,6687.0,56.81,6687.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,105.0,10909.0,105.0,10909.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,75.3,8435.0,75.3,8435.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,8.42,79.0,8.42,79.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,9.09,96.0,9.09,96.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.44,48.0,4.44,48.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,10.41,77.0,10.41,77.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,13.31,115.0,13.31,115.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GENERALI CENTRAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,25.73,146.0,25.73,146.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.3,10.0,0.3,10.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.85,5.0,0.85,5.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.33,7.0,0.33,7.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.0,10.0,-0.74,10.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Adjusted Negative Forecast
+2026-12-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.29,10.0,0.29,10.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GODIGIT LIFE INSURANCE LIMITED,Group Non Single Premium,0.33,8.0,0.33,8.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,59.62,17.0,59.62,17.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,77.2,19.0,77.2,19.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,75.92,5.0,75.92,5.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,75.12,21.0,75.12,21.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,83.88,11.0,83.88,11.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GODIGIT LIFE INSURANCE LIMITED,Group Single Premium,88.16,18.0,88.16,18.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,30.45,31.0,30.45,31.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,27.47,15.0,27.47,15.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,28.24,16.0,28.24,16.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,9.17,0.0,9.17,-1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Adjusted Negative Forecast
+2026-12-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,18.94,8.0,18.94,8.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GODIGIT LIFE INSURANCE LIMITED,Group Yearly Renewable Premium,29.32,29.0,29.32,29.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,10.35,2233.0,10.35,2233.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,11.41,2878.0,11.41,2878.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,15.89,3911.0,15.89,3911.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,15.92,4378.0,15.92,4378.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,15.58,3642.0,15.58,3642.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GODIGIT LIFE INSURANCE LIMITED,Individual Non Single Premium,14.29,3487.0,14.29,3487.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.0,2.0,-0.03,2.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Adjusted Negative Forecast
+2026-09-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.03,2.0,0.03,2.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.02,3.0,0.02,3.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.14,12.0,0.14,12.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.66,28.0,0.66,28.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,GODIGIT LIFE INSURANCE LIMITED,Individual Single Premium,0.28,18.0,0.28,18.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1636.18,28.0,1636.18,28.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1325.56,58.0,1325.56,58.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1622.82,43.0,1622.82,43.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1095.87,31.0,1095.87,31.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1261.58,42.0,1261.58,42.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1290.07,53.0,1290.07,53.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,20.95,25.0,20.95,25.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,17.36,44.0,17.36,44.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,14.69,27.0,14.69,27.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,19.13,48.0,19.13,48.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,23.15,48.0,23.15,48.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,HDFC LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,35.17,49.0,35.17,49.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1067.8,91878.0,1067.8,91878.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1200.83,110178.0,1200.83,110178.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,890.11,88113.0,890.11,88113.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1032.43,99107.0,1032.43,99107.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1396.04,129608.0,1396.04,129608.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1221.95,107230.0,1221.95,107230.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,338.92,3463.0,338.92,3463.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,398.56,4182.0,398.56,4182.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,301.19,3174.0,301.19,3174.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,346.12,3371.0,346.12,3371.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,427.63,4280.0,427.63,4280.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,HDFC LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,376.51,3408.0,376.51,3408.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,447.82,22.0,447.82,22.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,480.31,28.0,480.31,28.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,507.51,26.0,507.51,26.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,516.3,19.0,516.3,19.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,538.03,33.0,538.03,33.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Single Premium,560.32,24.0,560.32,24.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,602.09,178.0,602.09,178.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,436.04,203.0,436.04,203.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,527.28,165.0,527.28,165.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,599.06,186.0,599.06,186.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,450.02,146.0,450.02,146.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,486.89,179.0,486.89,179.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,576.75,44571.0,576.75,44571.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,664.44,56584.0,664.44,56584.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,585.78,47504.0,585.78,47504.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,632.85,60807.0,632.85,60807.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,774.55,62157.0,774.55,62157.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,766.12,60863.0,766.12,60863.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,149.6,2710.0,149.6,2710.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,180.49,1670.0,180.49,1670.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,152.58,1475.0,152.58,1475.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,167.61,1574.0,167.61,1574.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,182.62,1750.0,182.62,1750.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,ICICI PRUDENTIAL LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,176.76,1603.0,176.76,1603.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.01,0.0,0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.02,0.0,0.02,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.01,0.0,0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,70.86,7.0,70.86,7.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,99.26,12.0,99.26,12.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,77.33,14.0,77.33,14.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,60.07,15.0,60.07,15.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,154.06,18.0,154.06,18.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Single Premium,63.74,26.0,63.74,26.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,148.84,14970.0,148.84,14970.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,136.02,15524.0,136.02,15524.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,103.55,13944.0,103.55,13944.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,128.72,15629.0,128.72,15629.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,169.2,20750.0,169.2,20750.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,215.14,11867.0,215.14,11867.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,13.11,209.0,13.11,209.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,35.48,178.0,35.48,178.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,16.65,250.0,16.65,250.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,17.58,249.0,17.58,249.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,19.04,249.0,19.04,249.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDIAFIRST LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,12.81,163.0,12.81,163.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,2.28,6.0,2.28,6.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,80.97,5.0,80.97,5.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,1.93,2.0,1.93,2.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,5.86,13.0,5.86,13.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,10.49,14.0,10.49,14.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,17.0,4.0,17.0,4.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.82,3.0,0.82,3.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,5.17,5.0,5.17,5.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.2,4.0,0.2,4.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.99,9.0,0.99,9.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.76,14.0,0.76,14.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,0.46,8.0,0.46,8.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,78.15,9607.0,78.15,9607.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,110.02,12621.0,110.02,12621.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,80.5,10130.0,80.5,10130.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,90.38,11690.0,90.38,11690.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,145.89,14070.0,145.89,14070.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,119.66,12956.0,119.66,12956.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,3.37,74.0,3.37,74.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.07,127.0,4.07,127.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2.92,77.0,2.92,77.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2.45,83.0,2.45,83.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,3.16,77.0,3.16,77.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,INDUSIND NIPPON LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,4.21,94.0,4.21,94.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.02,0.0,0.02,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.08,0.0,0.08,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.14,0.0,0.14,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.26,0.0,0.26,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.23,0.0,0.23,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.12,0.0,0.12,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,200.46,8.0,200.46,8.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,202.75,15.0,202.75,15.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,215.98,4.0,215.98,4.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,224.15,13.0,224.15,13.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,235.84,9.0,235.84,9.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,250.97,14.0,250.97,14.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,151.63,86.0,151.63,86.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,186.84,96.0,186.84,96.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,123.2,101.0,123.2,101.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,122.79,59.0,122.79,59.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,290.92,70.0,290.92,70.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,253.42,44.0,253.42,44.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,184.31,18606.0,184.31,18606.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,276.59,24569.0,276.59,24569.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,197.71,19040.0,197.71,19040.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,221.84,21471.0,221.84,21471.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,358.56,31720.0,358.56,31720.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,286.46,25715.0,286.46,25715.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,98.2,7570.0,98.2,7570.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,142.1,6889.0,142.1,6889.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,110.14,9435.0,110.14,9435.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,100.38,17698.0,100.38,17698.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,156.95,2439.0,156.95,2439.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,KOTAK MAHINDRA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,113.97,11041.0,113.97,11041.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,449.9,414.0,449.9,414.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,539.7,445.0,539.7,445.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,606.57,273.0,606.57,273.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,631.12,694.0,631.12,694.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,319.75,549.0,319.75,549.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,LIFE INSURANCE CORPORATION OF INDIA,Group Non Single Premium,189.27,431.0,189.27,431.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,9971.17,58.0,9971.17,58.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,16677.34,82.0,16677.34,82.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,13719.3,129.0,13719.3,129.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,9821.62,182.0,9821.62,182.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,14233.07,159.0,14233.07,159.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,LIFE INSURANCE CORPORATION OF INDIA,Group Single Premium,13799.95,66.0,13799.95,66.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,807.24,439.0,807.24,439.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,661.9,658.0,661.9,658.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,144.65,898.0,144.65,898.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,370.68,1261.0,370.68,1261.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,178.11,1040.0,178.11,1040.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,LIFE INSURANCE CORPORATION OF INDIA,Group Yearly Renewable Premium,251.11,917.0,251.11,917.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,2439.0,1318594.0,2439.0,1318594.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,2609.11,1276453.0,2609.11,1276453.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,2526.85,1187268.0,2526.85,1187268.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,2465.39,1289281.0,2465.39,1289281.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,3351.73,1670544.0,3351.73,1670544.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Non Single Premium,3252.42,1803244.0,3252.42,1803244.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,2355.46,84251.0,2355.46,84251.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,2469.06,80270.0,2469.06,80270.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,2276.64,71171.0,2276.64,71171.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,2580.91,86037.0,2580.91,86037.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,3211.23,98982.0,3211.23,98982.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,LIFE INSURANCE CORPORATION OF INDIA,Individual Single Premium,2948.26,93468.0,2948.26,93468.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.01,0.0,0.01,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.04,0.0,0.04,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.04,0.0,0.04,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.05,0.0,0.05,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.03,0.0,0.03,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,178.41,4.0,178.41,4.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,188.26,4.0,188.26,4.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,304.71,5.0,304.71,5.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,114.48,3.0,114.48,3.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,142.0,2.0,142.0,2.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Single Premium,596.92,3.0,596.92,3.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,34.84,13.0,34.84,13.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,11.94,11.0,11.94,11.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,9.95,10.0,9.95,10.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,4.47,7.0,4.47,7.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,6.08,8.0,6.08,8.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,7.49,6.0,7.49,6.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,193.18,17662.0,193.18,17662.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,202.24,18672.0,202.24,18672.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,154.17,15180.0,154.17,15180.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,163.96,16737.0,163.96,16737.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,245.4,24551.0,245.4,24551.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,209.16,28045.0,209.16,28045.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,58.91,4312.0,58.91,4312.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,48.9,2234.0,48.9,2234.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,44.38,2156.0,44.38,2156.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,50.3,2643.0,50.3,2643.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,59.64,2426.0,59.64,2426.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PNB METLIFE LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,45.99,1842.0,45.99,1842.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,83.08,3.0,83.08,3.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,80.4,1.0,80.4,1.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,80.08,2.0,80.08,2.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,70.93,0.0,70.93,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,74.74,3.0,74.74,3.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Single Premium,89.25,1.0,89.25,1.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,2.91,5.0,2.91,5.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,4.91,9.0,4.91,9.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,3.9,15.0,3.9,15.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,7.74,14.0,7.74,14.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,22.3,10.0,22.3,10.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PRAMERICA LIFE INSURANCE LIMITED.,Group Yearly Renewable Premium,38.12,22.0,38.12,22.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,28.05,5120.0,28.05,5120.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,26.22,4912.0,26.22,4912.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,23.71,3928.0,23.71,3928.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,22.58,4072.0,22.58,4072.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,29.27,6568.0,29.27,6568.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Non Single Premium,28.29,5281.0,28.29,5281.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.75,25.0,0.75,25.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.23,14.0,0.23,14.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.49,21.0,0.49,21.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.83,27.0,0.83,27.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.15,9.0,0.15,9.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,PRAMERICA LIFE INSURANCE LIMITED.,Individual Single Premium,0.62,18.0,0.62,18.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,PRIVATE,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,PRIVATE,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,PRIVATE,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,PRIVATE,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,PRIVATE,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Unavailable
+2026-09-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Unavailable
+2026-10-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Unavailable
+2026-11-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Unavailable
+2026-12-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Unavailable
+2027-01-01,SAHARA INDIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,,,,,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Unavailable
+2026-08-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,1.26,0.0,1.26,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.42,0.0,0.42,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.54,0.0,0.54,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.92,0.0,0.92,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,3.78,0.0,3.78,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,2.46,0.0,2.46,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1095.88,15.0,1095.88,15.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1328.08,23.0,1328.08,23.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,823.34,33.0,823.34,33.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,603.22,19.0,603.22,19.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,1004.88,29.0,1004.88,29.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,736.41,12.0,736.41,12.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,95.74,14.0,95.74,14.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,68.57,10.0,68.57,10.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,58.37,17.0,58.37,17.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,49.81,22.0,49.81,22.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,62.49,20.0,62.49,20.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SBI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,35.65,17.0,35.65,17.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1460.93,157606.0,1460.93,157606.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1802.1,177854.0,1802.1,177854.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1628.43,159404.0,1628.43,159404.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1938.72,187154.0,1938.72,187154.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,4181.7,308959.0,4181.7,308959.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,1926.18,178329.0,1926.18,178329.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,667.43,8720.0,667.43,8720.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,754.06,9705.0,754.06,9705.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,674.33,8740.0,674.33,8740.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,868.53,10382.0,868.53,10382.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1084.11,12889.0,1084.11,12889.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SBI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,833.06,11165.0,833.06,11165.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,35.99,1.0,35.99,1.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,37.18,1.0,37.18,1.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,43.09,0.0,43.09,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,45.35,1.0,45.35,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,44.1,1.0,44.1,1.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Single Premium,48.59,2.0,48.59,2.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,15.88,3.0,15.88,3.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,5.53,3.0,5.53,3.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,10.87,0.0,10.87,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,18.33,8.0,18.33,8.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,2.56,3.0,2.56,3.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,10.53,3.0,10.53,3.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,105.65,37853.0,105.65,37853.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,120.5,41630.0,120.5,41630.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,100.31,35855.0,100.31,35855.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,109.74,40256.0,109.74,40256.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,170.84,53216.0,170.84,53216.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,132.77,48824.0,132.77,48824.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,16.95,423.0,16.95,423.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,17.83,479.0,17.83,479.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,17.13,489.0,17.13,489.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,21.45,437.0,21.45,437.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,24.36,613.0,24.36,613.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,SHRIRAM LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,15.22,481.0,15.22,481.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,0.0,0.0,0.0,0.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,160.34,2.0,160.34,2.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,95.89,5.0,95.89,5.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,285.78,3.0,285.78,3.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,96.65,1.0,96.65,1.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,389.54,2.0,389.54,2.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Single Premium,496.21,3.0,496.21,3.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,32.52,5.0,32.52,5.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,14.88,7.0,14.88,7.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,9.04,7.0,9.04,7.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,7.95,2.0,7.95,2.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,8.48,3.0,8.48,3.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,10.65,6.0,10.65,6.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,98.03,12204.0,98.03,12204.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,231.92,24336.0,231.92,24336.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,134.45,14033.0,134.45,14033.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,281.37,22453.0,281.37,22453.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,195.44,19256.0,195.44,19256.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,167.63,17376.0,167.63,17376.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,5.3,140.0,5.3,140.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,13.71,347.0,13.71,347.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,7.85,158.0,7.85,158.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,8.94,175.0,8.94,175.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,10.6,194.0,10.6,194.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,STAR UNION DAI-ICHI LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,7.91,175.0,7.91,175.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,12.2,16.0,12.2,16.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,84.16,10.0,84.16,10.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,3.65,9.0,3.65,9.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,6.779999999999999,23.0,6.779999999999999,23.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,18.48,25.0,18.48,25.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Non Single Premium,20.5,12.0,20.5,12.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5378.4800000000005,222.0,5378.4800000000005,222.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5949.379999999999,263.0,5949.379999999999,263.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5826.38,215.0,5826.38,215.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,4362.62,189.0,4362.62,189.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5458.61,211.0,5458.61,211.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Single Premium,5575.35,192.0,5575.35,192.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1193.44,511.0,1193.44,511.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1092.49,589.0,1092.49,589.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,943.08,513.0,943.08,513.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1078.51,507.0,1078.51,507.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1093.24,535.0,1093.24,535.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Group Yearly Renewable Premium,1147.74,560.0,1147.74,560.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,7379.629999999999,811118.0,7379.629999999999,811118.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,9141.99,921538.0,9141.99,921538.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,6955.07,716238.0,6955.07,716238.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,8529.1,871095.0,8529.1,871095.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,13008.34,1211524.0,13008.34,1211524.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Non Single Premium,9171.009999999998,939284.0,9171.009999999998,939284.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
+2026-08-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1795.22,32996.0,1795.22,32996.0,Seasonal Naive,Seasonal Naive,v1,2025-08-01,Forecast Available
+2026-09-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2124.02,33141.0,2124.02,33141.0,Seasonal Naive,Seasonal Naive,v1,2025-09-01,Forecast Available
+2026-10-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,1741.27,34267.0,1741.27,34267.0,Seasonal Naive,Seasonal Naive,v1,2025-10-01,Forecast Available
+2026-11-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2092.97,40452.0,2092.97,40452.0,Seasonal Naive,Seasonal Naive,v1,2025-11-01,Forecast Available
+2026-12-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2625.71,34455.0,2625.71,34455.0,Seasonal Naive,Seasonal Naive,v1,2025-12-01,Forecast Available
+2027-01-01,TATA AIA LIFE INSURANCE COMPANY LIMITED,Individual Single Premium,2157.07,37748.0,2157.07,37748.0,Seasonal Naive,Seasonal Naive,v1,2026-01-01,Forecast Available
