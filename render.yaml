@@ -3,6 +3,6 @@ services:
     name: polivision
     runtime: python
     rootDir: .
-    buildCommand: pip install -r "mkb AAGGG!/mitron/POLIVISION/requirements.txt"
-    startCommand: streamlit run "mkb AAGGG!/mitron/POLIVISION/app.py" --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
+    buildCommand: pip install -r mkb_AAGGG/mitron/POLIVISION/requirements.txt
+    startCommand: streamlit run mkb_AAGGG/mitron/POLIVISION/app.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
     plan: free
